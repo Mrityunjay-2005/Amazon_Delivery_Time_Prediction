@@ -1,2 +1,12 @@
-# Amazon_Delivery_Time_Prediction
-A machine learning project to predict e-commerce delivery times using factors like distance, traffic, weather, and agent details. Includes data cleaning, feature engineering, EDA, regression modeling, and a Streamlit app for real-time predictions. Random Forest achieved the best accuracy (R² ≈ 0.81).
+# Delivery Time Prediction
+
+Estimate e-commerce delivery time from route distance, weather, traffic, vehicle type, and delivery agent information.
+
+## Explore the project
+
+- [Modeling notebook](Amazon_Delivery_Time_Prediction.ipynb) — data cleaning, feature engineering, exploratory analysis, and regression model comparison.
+- [Project report](Amazon_Delivery_Time_Report.pdf) — project methodology and results. The original project summary reports Random Forest as the strongest model tested, with an R² of approximately 0.81.
+- [Streamlit app](app.py) — prediction form and local SQLite prediction history.
+- [Dataset](amazon_delivery.csv) — input for the notebook.
+
+The app loads `best_delivery_model.pkl` from the working directory. Supply a compatible trained artifact before making predictions. Start with the notebook or report for a walkthrough using the files included here.
